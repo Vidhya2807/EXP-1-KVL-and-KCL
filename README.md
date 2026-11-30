@@ -104,7 +104,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-![image](
+![image](https://github.com/Vidhya2807/EXP-1-KVL-and-KCL/blob/main/kvl%20calculation.jpeg)
 
 **Figure 5:** KVL calculation
 
