@@ -2,7 +2,7 @@
 
 | **Name:** | Vidhya E | **Reg. No.:** | 26018074 |
 |---|---|---|---|
-| **Date:** |30/11/2026 | **Batch / Section:** | |
+| **Date:** |30/11/2026 | **Batch / Section:** | 26ODJ084|
 
 ---
 
@@ -104,7 +104,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-
+![image](
 
 **Figure 5:** KVL calculation
 
