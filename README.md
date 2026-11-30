@@ -91,7 +91,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### B. KCL – Current measurements
 
-| **S. No.**|Branch current I1 | Branch current I2 | Branch current I3|I1 + I2 + I3 (A) |
+| **S. No.**|**Branch current I1** | **Branch current I2** | **Branch current I3**|**I1 + I2 + I3 (A)** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | Theoritical | -1.48A|1.85A | 0.56A| 52.63V |
 | Practical |1.58A | 1.05A | 0.53A | 52.6V |
@@ -104,7 +104,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+
 
 **Figure 5:** KVL calculation
 
