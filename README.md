@@ -98,7 +98,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 | Theoritical | -1.48A|1.85A | 0.56A| 52.63V |
 | Practical |1.58A | 1.05A | 0.53A | 52.6V |
 
-![image]()
+![image](https://github.com/Vidhya2807/EXP-1-KVL-and-KCL/blob/main/Screenshot%202026-11-30%20234806.png)
 ## CALCULATIONS
 
 ### A. KVL
