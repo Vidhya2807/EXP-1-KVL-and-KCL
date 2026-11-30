@@ -89,6 +89,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 | Theoritical |100 | 1668 V | 27.8 V  | 55.6 V | 100.05 |
 | Practical |100 | 16.7| 27.8 V|55.6 V| 100.1 |
 
+![image]()
+
 ### B. KCL – Current measurements
 
 | **S. No.**|**Branch current I1** | **Branch current I2** | **Branch current I3**|**I1 + I2 + I3 (A)** |
@@ -96,6 +98,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 | Theoritical | -1.48A|1.85A | 0.56A| 52.63V |
 | Practical |1.58A | 1.05A | 0.53A | 52.6V |
 
+![image]()
 ## CALCULATIONS
 
 ### A. KVL
