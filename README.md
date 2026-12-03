@@ -54,13 +54,13 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-![IMAGE](https://github.com/Vidhya2807/EXP-1-KVL-and-KCL/blob/main/kvl.jpeg)
+![IMAGE]()
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-![IMAGE](https://github.com/Vidhya2807/EXP-1-KVL-and-KCL/blob/main/kcl.jpeg)
+![IMAGE]()
 
 **Figure 2:** KCL verification circuit
 
